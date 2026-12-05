@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UIGrab Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="head">
+      <div>
+        <h1>UIGrab Settings</h1>
+        <p class="sub">100% local inspection. Zero telemetry, no servers.</p>
+      </div>
+      <span class="shortcut">Shortcut: <kbd>Alt+G</kbd></span>
+    </header>
+
+    <form id="settings-form" class="card">
+      <div class="field">
+        <label for="defaultTab">Default export format</label>
+        <select id="defaultTab" name="defaultTab">
+          <option value="html">HTML + CSS (Self-contained)</option>
+          <option value="tailwind">Tailwind Utilities</option>
+          <option value="ai">AI Coding Spec</option>
+          <option value="tokens">Design Tokens &amp; SVG</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="previewTheme">Preview canvas backdrop</label>
+        <select id="previewTheme" name="previewTheme">
+          <option value="source">Match page background</option>
+          <option value="dark">Dark (#111318)</option>
+          <option value="light">Light (#f8fafc)</option>
+          <option value="checker">Transparency grid</option>
+        </select>
+      </div>
+
+      <label class="toggle">
+        <input type="checkbox" id="includeAnimations" name="includeAnimations">
+        <span>Extract <code>@keyframes</code> animations and transitions</span>
+      </label>
+
+      <label class="toggle">
+        <input type="checkbox" id="includeFonts" name="includeFonts">
+        <span>Extract <code>@font-face</code> &amp; font stylesheet links</span>
+      </label>
+
+      <label class="toggle">
+        <input type="checkbox" id="includeTokens" name="includeTokens">
+        <span>Resolve referenced CSS custom properties (<code>--vars</code>)</span>
+      </label>
+
+      <label class="toggle">
+        <input type="checkbox" id="autoCopyOnPick" name="autoCopyOnPick">
+        <span>Auto-copy output when selecting an element</span>
+      </label>
+
+      <div class="actions">
+        <button type="submit" class="btn-primary">Save Settings</button>
+        <span id="status" role="status" aria-live="polite" class="status"></span>
+      </div>
+    </form>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "uigrab",
+  "version": "0.1.0",
+  "description": "Hover and copy any webpage UI element as standalone HTML, CSS, Tailwind, design tokens, or an AI-ready spec.",
+  "type": "module",
+  "scripts": {
+    "icons": "node scripts/generate-icons.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/build.mjs && node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}
