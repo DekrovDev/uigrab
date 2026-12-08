@@ -2,7 +2,7 @@
 
 Lightweight Manifest V3 browser extension for **Firefox**, **Chrome**, **Edge**, and **Brave**: hover over any live webpage element to inspect and copy clean standalone **HTML + CSS**, **Tailwind utilities**, **design tokens**, **inline SVGs**, and structured **AI coding specs** — 100% locally with zero servers or subscriptions.
 
-**Firefox Add-ons (AMO):** https://addons.mozilla.org/firefox/addon/uigrab/ · **Links:** https://links.dekrov.com
+**[Install for Firefox (AMO)](https://addons.mozilla.org/addon/uigrab/)** · **[All Releases](https://github.com/DekrovDev/uigrab/releases/latest)** · **Links:** https://links.dekrov.com
 
 ![UIGrab Inspector Preview](assets/store/screenshot-1-1280x800.png)
 
@@ -21,7 +21,7 @@ Lightweight Manifest V3 browser extension for **Firefox**, **Chrome**, **Edge**,
 
 ## Install
 
-- **Firefox Add-ons (AMO):** https://addons.mozilla.org/firefox/addon/uigrab/ *(pending initial AMO review; direct `.zip` builds are available in [Releases](https://github.com/DekrovDev/uigrab/releases))*
+- **Firefox (1-click install):** **[Install from Firefox Add-ons (AMO)](https://addons.mozilla.org/addon/uigrab/)** *(direct `.zip` builds are also available in [Releases](https://github.com/DekrovDev/uigrab/releases))*
 - **Chrome / Edge / Brave:** download `uigrab-chrome-v0.1.0.zip` from [Releases](https://github.com/DekrovDev/uigrab/releases), unpack it, enable **Developer mode** in `chrome://extensions`, and click **Load unpacked**.
 
 ## Install Locally (Development / Testing)
